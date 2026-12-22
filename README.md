@@ -131,6 +131,23 @@ Gerenciamento de horários para reduzir conflitos de agenda.
 
 ---
 
+## 📊 Estatísticas & Atividade
+
+<div align="center">
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=daltonneres&theme=tokyonight" alt="Resumo do perfil e gráfico de contribuições"/>
+
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=daltonneres&theme=tokyonight" alt="Estatísticas do GitHub"/>
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=daltonneres&theme=tokyonight" alt="Linguagens por repositório"/>
+
+<img width="100%" src="https://streak-stats.demolab.com?user=daltonneres&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições"/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=daltonneres&bg_color=1a1b27&color=38bdae&line=628fdb&point=ffffff&area=true&hide_border=true&custom_title=Gráfico%20de%20Contribuições" alt="Gráfico de atividade"/>
+
+</div>
+
+---
+
 ## 🐍 Minhas contribuições
 
 <p align="center">
