@@ -142,7 +142,6 @@ Gerenciamento de horários para reduzir conflitos de agenda.
 
 <img width="100%" src="https://streak-stats.demolab.com?user=daltonneres&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições"/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=daltonneres&bg_color=1a1b27&color=38bdae&line=628fdb&point=ffffff&area=true&hide_border=true&custom_title=Gráfico%20de%20Contribuições" alt="Gráfico de atividade"/>
 
 </div>
 
