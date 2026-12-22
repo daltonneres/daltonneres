@@ -4,11 +4,36 @@
 
 <h1 align="center">E aí! 👋 Tudo bem?</h1>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=Desenvolvedor+Full+Stack+%F0%9F%92%BB;Desenvolvedor+de+Software+na+CISS+S.A+%F0%9F%8F%A2;Freelancer%3A+sites%2C+landing+pages+e+sistemas+%F0%9F%9A%80;Estudante+de+ADS+na+UNIPAR+%F0%9F%8E%93" alt="Desenvolvedor Full Stack, CISS S.A, freelancer e estudante de ADS"/>
+</p>
+
+<p align="center">
+  <a href="#-projetos-em-destaque">🚀 Projetos</a> •
+  <a href="#-tecnologias-que-utilizo">🛠️ Tecnologias</a> •
+  <a href="#-estatísticas--atividade">📊 Estatísticas</a> •
+  <a href="#-vamos-conectar">🤝 Contato</a>
+</p>
+
 👋 Olá! Sou Dalton José Neres, Desenvolvedor Full Stack e Desenvolvedor de Software na CISS S.A, atuando na criação de soluções digitais modernas, escaláveis e orientadas à experiência do usuário.
 
 Atualmente curso Análise e Desenvolvimento de Sistemas (ADS) na UNIPAR e atuo também como desenvolvedor freelancer, criando sites institucionais, landing pages e sistemas administrativos para empresas locais e regionais.
 
 Tenho grande interesse por desenvolvimento web, arquitetura de software, acessibilidade e construção de produtos digitais que geram impacto real para empresas e pessoas.
+
+---
+
+## 👨‍💻 Quem sou eu
+
+```javascript
+const dalton = {
+  cargo: "Desenvolvedor de Software @ CISS S.A",
+  tambem: "Desenvolvedor Full Stack freelancer",
+  estudando: ["ADS na UNIPAR", "Java", "Arquitetura de Software", "Performance Web"],
+  foco: ["Front-end moderno", "UI/UX", "Acessibilidade"],
+  idiomas: { portugues: "Nativo", ingles: "Intermediário" },
+};
+```
 
 ---
 
@@ -35,66 +60,112 @@ Tenho grande interesse por desenvolvimento web, arquitetura de software, acessib
 
 # 🚀 Projetos em Destaque
 
-### 🌎 You Can — Escola de Inglês
-Plataforma institucional bilíngue desenvolvida para captação de alunos, apresentação de cursos e fortalecimento da presença digital da escola.
-
-`HTML` `CSS` `JavaScript`
-
-🔗 [Ver projeto](https://www.youcanescoladeingles.com.br/)
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🌎 You Can — Escola de Inglês</h3>
+<p>Plataforma institucional bilíngue desenvolvida para captação de alunos, apresentação de cursos e fortalecimento da presença digital da escola.</p>
+<p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
+<a href="https://www.youcanescoladeingles.com.br/"><img src="https://img.shields.io/badge/Ver_projeto-2563eb?style=for-the-badge" alt="Ver projeto: 🌎 You Can — Escola de Inglês"/></a>
+</td>
+<td width="50%" valign="top">
+<h3>💄 Ana Luiza Fernandes Makeup</h3>
+<p>Sistema de gerenciamento de atendimentos com área administrativa, organização de agenda e persistência de dados. Case de sucesso com cliente ativa desde outubro de 2025.</p>
+<p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Firebase</code></p>
+<a href="https://ana-luiza-fernandes-makeup-site.vercel.app/"><img src="https://img.shields.io/badge/Ver_projeto-2563eb?style=for-the-badge" alt="Ver projeto: 💄 Ana Luiza Fernandes Makeup"/></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>💎 Alisson de Paula Joias</h3>
+<p>Landing page premium para joalheria especializada em ouro 18K, com apresentação de produtos, catálogo organizado e foco em conversão via WhatsApp.</p>
+<p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
+<a href="https://daltonneres.github.io/joias_apresentacao_fabiana/"><img src="https://img.shields.io/badge/Ver_projeto-2563eb?style=for-the-badge" alt="Ver projeto: 💎 Alisson de Paula Joias"/></a>
+</td>
+<td width="50%" valign="top">
+<h3>📊 Dashboard Multiuso</h3>
+<p>Sistema de visualização e controle de dados com métricas em tempo real, adaptável a diferentes tipos de negócio.</p>
+<p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
+<a href="https://daltonneres.github.io/dashboard-EMPRESAS/"><img src="https://img.shields.io/badge/Ver_projeto-2563eb?style=for-the-badge" alt="Ver projeto: 📊 Dashboard Multiuso"/></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>📅 Sistema de Agendamentos</h3>
+<p>Solução web para organização de horários e atendimentos, com interface intuitiva e gerenciamento centralizado.</p>
+<p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
+<a href="https://daltonneres.github.io/agendaaqui/"><img src="https://img.shields.io/badge/Ver_projeto-2563eb?style=for-the-badge" alt="Ver projeto: 📅 Sistema de Agendamentos"/></a>
+</td>
+<td width="50%" valign="top">
+<h3>🍕 La Famiglia Pizza</h3>
+<p>Cardápio digital responsivo desenvolvido para facilitar pedidos e melhorar a navegação do usuário em dispositivos móveis.</p>
+<p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
+<a href="https://daltonneres.github.io/Lafamigliapizza-site/"><img src="https://img.shields.io/badge/Ver_projeto-2563eb?style=for-the-badge" alt="Ver projeto: 🍕 La Famiglia Pizza"/></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🎓 Portfólio Profissional</h3>
+<p>Site desenvolvido para apresentar projetos, experiência e serviços — com página dedicada de suporte técnico separada da vitrine de desenvolvimento.</p>
+<p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
+<a href="https://linkneres.vercel.app/"><img src="https://img.shields.io/badge/Ver_projeto-2563eb?style=for-the-badge" alt="Ver projeto: 🎓 Portfólio Profissional"/></a>
+</td>
+<td></td>
+</tr>
+</table>
 
 ---
 
-### 💄 Ana Luiza Fernandes Makeup
-Sistema de gerenciamento de atendimentos com área administrativa, organização de agenda e persistência de dados. Case de sucesso com cliente ativa desde outubro de 2025.
+## 🚀 Tecnologias que utilizo
 
-`HTML` `CSS` `JavaScript` `Firebase`
+### 🎯 No dia a dia
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,firebase,git,github" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind, Node.js, Firebase, Git, GitHub"/>
+</p>
 
-🔗 [Ver projeto](https://ana-luiza-fernandes-makeup-site.vercel.app/)
-
----
-
-### 💎 Alisson de Paula Joias
-Landing page premium para joalheria especializada em ouro 18K, com apresentação de produtos, catálogo organizado e foco em conversão via WhatsApp.
-
-`HTML` `CSS` `JavaScript`
-
-🔗 [Ver projeto](https://daltonneres.github.io/joias_apresentacao_fabiana/)
+### 🧩 Também utilizo / conheço
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=php,py,java,cs,cpp,express,mysql,postgres,mongodb,docker,linux,vscode,githubactions,aws,kubernetes,nginx,androidstudio,apple,swift,tensorflow,pytorch&perline=11" alt="PHP, Python, Java, C#, C++, Express, MySQL, PostgreSQL, MongoDB, Docker, Linux, VS Code, GitHub Actions, AWS, Kubernetes, Nginx, Android, iOS, Swift, TensorFlow, PyTorch"/>
+</p>
 
 ---
 
-### 📊 Dashboard Multiuso
-Sistema de visualização e controle de dados com métricas em tempo real, adaptável a diferentes tipos de negócio.
+## 🧠 Diferenciais
 
-`HTML` `CSS` `JavaScript`
-
-🔗 [Ver projeto](https://daltonneres.github.io/dashboard-EMPRESAS/)
-
----
-
-### 📅 Sistema de Agendamentos
-Solução web para organização de horários e atendimentos, com interface intuitiva e gerenciamento centralizado.
-
-`HTML` `CSS` `JavaScript`
-
-🔗 [Ver projeto](https://daltonneres.github.io/agendaaqui/)
+- Experiência prática com **projetos reais e freelas**
+- Atuação profissional na **CISS S.A**
+- Foco em **acessibilidade e experiência do usuário**
+- Desenvolvimento orientado a **resultados**
+- Visão de produto e negócio (não apenas código)
+- Facilidade para aprender novas tecnologias
 
 ---
 
-### 🍕 La Famiglia Pizza
-Cardápio digital responsivo desenvolvido para facilitar pedidos e melhorar a navegação do usuário em dispositivos móveis.
+<details>
+<summary><b>💡 Foco, estudos e objetivos (clique para abrir)</b></summary>
+<br>
 
-`HTML` `CSS` `JavaScript`
+📚 **Atualmente estou focado em:**
+- Desenvolvimento **Full Stack**, com ênfase em **Front-end moderno**
+- Criação de interfaces com foco em **UI/UX, performance e acessibilidade**
+- Aplicação de **boas práticas, arquitetura e organização de projetos**
+- Aprendizado contínuo e adaptação às **novas tecnologias do ecossistema web**
 
-🔗 [Ver projeto](https://daltonneres.github.io/Lafamigliapizza-site/)
+📖 **Atualmente estudando:**
+- Java
+- Arquitetura de Software
+- Desenvolvimento Full Stack
+- Boas práticas de programação
+- Performance Web
+- Acessibilidade Digital
 
----
+🎯 **Objetivos:**
+- Evoluir como **Desenvolvedor Full Stack**, aprofundando especialização em Front-end
+- Construir **produtos digitais robustos, escaláveis e de alto nível**
+- Atuar em projetos inovadores com **impacto real no mercado**
+- Contribuir para soluções que gerem impacto real para empresas e pessoas
 
-### 🎓 Portfólio Profissional
-Site desenvolvido para apresentar projetos, experiência e serviços — com página dedicada de suporte técnico separada da vitrine de desenvolvimento.
-
-`HTML` `CSS` `JavaScript`
-
-🔗 [Acesse meu portfólio completo](https://linkneres.vercel.app/)
+</details>
 
 ---
 
@@ -125,86 +196,10 @@ Site desenvolvido para apresentar projetos, experiência e serviços — com pá
 # 🐍 Animação dos Commits
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/daltonneres/daltonneres/output/github-contribution-grid-snake-dark.svg" alt="Snake animation"/>
-</p>
-
----
-
-## 🧠 Diferenciais
-
-- Experiência prática com **projetos reais e freelas**
-- Atuação profissional na **CISS S.A**
-- Foco em **acessibilidade e experiência do usuário**
-- Desenvolvimento orientado a **resultados**
-- Visão de produto e negócio (não apenas código)
-- Facilidade para aprender novas tecnologias
-
----
-
-## 💡 Sobre mim
-
-📚 **Atualmente estou focado em:**
-- Desenvolvimento **Full Stack**, com ênfase em **Front-end moderno**
-- Criação de interfaces com foco em **UI/UX, performance e acessibilidade**
-- Aplicação de **boas práticas, arquitetura e organização de projetos**
-- Aprendizado contínuo e adaptação às **novas tecnologias do ecossistema web**
-
-📖 **Atualmente estudando:**
-- Java
-- Arquitetura de Software
-- Desenvolvimento Full Stack
-- Boas práticas de programação
-- Performance Web
-- Acessibilidade Digital
-
-🎯 **Objetivos:**
-- Evoluir como **Desenvolvedor Full Stack**, aprofundando especialização em Front-end
-- Construir **produtos digitais robustos, escaláveis e de alto nível**
-- Atuar em projetos inovadores com **impacto real no mercado**
-- Contribuir para soluções que gerem impacto real para empresas e pessoas
-
----
-
-## 🚀 Tecnologias que utilizo
-
-### 🎯 No dia a dia
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" title="HTML"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" title="CSS"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" title="JavaScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40" title="TypeScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" title="React"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="40" title="Next.js"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="40" title="Tailwind CSS"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40" title="Node.js"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="40" title="Firebase"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" title="Git"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" title="GitHub"/>
-</p>
-
-### 🧩 Também utilizo / conheço
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="36" title="PHP"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="36" title="Python"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="36" title="Java"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="36" title="C#"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="36" title="C++"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="36" title="Express"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="36" title="MySQL"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="36" title="PostgreSQL"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="36" title="MongoDB"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="36" title="Docker"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="36" title="Linux"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="36" title="VS Code"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" width="36" title="GitHub Actions"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="36" title="AWS"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" width="36" title="Kubernetes"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" width="36" title="Nginx"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" width="36" title="Android"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apple/apple-original.svg" width="36" title="iOS"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg" width="36" title="Swift"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="36" title="TensorFlow"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="36" title="PyTorch"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/daltonneres/daltonneres/output/github-contribution-grid-snake-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/daltonneres/daltonneres/output/github-contribution-grid-snake.svg" alt="Animação da cobrinha nas contribuições"/>
+  </picture>
 </p>
 
 ---
@@ -233,3 +228,7 @@ Se você busca alguém comprometido com qualidade, inovação e resultado, vamos
 ---
 
 <p align="center">🧠 "Tecnologia não é apenas código. É a capacidade de transformar ideias em soluções que geram impacto real."</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=120&section=footer" alt=""/>
+</p>
